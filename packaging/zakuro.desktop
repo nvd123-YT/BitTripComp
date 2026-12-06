@@ -1,8 +1,8 @@
 [Desktop Entry]
 Type=Application
-Name=Mario Kart 7 Recompiled
-Comment=Mario Kart 7 Recompiled for desktop
-Exec=mario-kart-7 %f
+Name=BIT.TRIP SAGA Recompiled
+Comment=BIT.TRIP SAGA Recompiled for desktop
+Exec=bit-trip-saga %f
 Icon=zakuro
 Terminal=false
 Categories=Game;Emulator;
